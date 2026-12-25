@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Slim · 项目精简"
+  short_description: "按功能和维护需求生成独立精简副本，保留原项目并对照验证"
+  default_prompt: "用 $project-slim 为当前项目生成独立精简版，保持原项目不变，对照验证功能并列出未验证项。"
